@@ -10,7 +10,9 @@ I dag er det tilkomne inntekter som saksbehandleren registrerer i Speil, som lag
 |---|---|
 | `spesidaler-api` | Eier databasen. Har et HTTP-API for å lagre inntektsendringer og hente inntekter for et tidsrom. |
 | `spesidaler-async` | Lytter på rapiden, sender inntektsendringer og behov videre til `spesidaler-api` og publiserer svarene på rapiden. |
-| `opprydding-dev` | Sletter personer fra databasen i dev. |
+| `spesidaler-opprydding-dev` | Sletter personer fra databasen i dev. |
+
+Imagene heter `sp-spesidaler-api`, `sp-spesidaler-async` og `sp-spesidaler-opprydding-dev` etter repoet, men Nais-applikasjonene heter av historiske grunner `spesidaler-api`, `spesidaler-async` og `spesidaler-opprydding-dev`.
 
 ## Hva appen gjør
 

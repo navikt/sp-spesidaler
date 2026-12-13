@@ -1,7 +1,7 @@
 [versions]
 flyway = "13.13.0"
 hikaricp = "7.1.0"
-sykepengerGradlePlugins = "20261209.1504"
+sykepengerGradlePlugins = "20261213.1315"
 tbd-libs = "20261210.0930"
 
 [libraries]
@@ -35,5 +35,5 @@ logback = [
 ]
 
 [plugins]
-sykepenger-deployable = { id = "no.nav.sykepenger.deployable", version.ref = "sykepengerGradlePlugins" }
-sykepenger-root = { id = "no.nav.sykepenger.root", version.ref = "sykepengerGradlePlugins" }
+sykepenger-deployable = { id = "no.nav.sykepenger.gradle-plugins.deployable", version.ref = "sykepengerGradlePlugins" }
+sykepenger-root = { id = "no.nav.sykepenger.gradle-plugins.root", version.ref = "sykepengerGradlePlugins" }

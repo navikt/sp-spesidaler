@@ -1,4 +1,4 @@
-rootProject.name = "spesidaler"
+rootProject.name = "sp-spesidaler-parent"
 include(
     "api",
     "async",
