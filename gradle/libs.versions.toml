@@ -7,7 +7,7 @@ tbd-libs = "20261213.0952"
 [libraries]
 flyway-database-postgresql = { module = "org.flywaydb:flyway-database-postgresql", version.ref = "flyway" }
 hikaricp = { module = "com.zaxxer:HikariCP", version.ref = "hikaricp" }
-cloud-sql-postgres-socket-factory = "com.google.cloud.sql:postgres-socket-factory:1.31.2"
+cloud-sql-postgres-socket-factory = "com.google.cloud.sql:postgres-socket-factory:1.31.3"
 kotliquery = "com.github.seratch:kotliquery:1.9.1"
 ktor-server-auth = { module = "io.ktor:ktor-server-auth" }
 ktor-server-auth-jwt = { module = "io.ktor:ktor-server-auth-jwt" }
